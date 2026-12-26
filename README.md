@@ -3,6 +3,6 @@ This repository is my analysis of various religious/supernatural beliefs in hope
 
 ## What are the Goals of this Repository?
 Current List of Goals:
-1. Make a website.
-2. Catalogue supernatural claims.
-3. Catalogue supernatural evidence.
+1. Make a website. (Encyclopedic, SCP Style.)
+2. Catalogue religious beliefs.
+3. Catalogue religious evidence.
